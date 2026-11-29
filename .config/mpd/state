@@ -1,8 +1,8 @@
 sw_volume: 100
 audio_device_state:1:PipeWire
 state: play
-current: 1
-time: 120.286
+current: 3
+time: 119.99000000000001
 random: 0
 repeat: 0
 single: 0
@@ -24,4 +24,24 @@ playlist_begin
 9:Radiohead/OK Computer (1997)/10 No Surprises.flac
 10:Radiohead/OK Computer (1997)/11 Lucky.flac
 11:Radiohead/OK Computer (1997)/12 The Tourist.flac
+12:Radiohead/In Rainbows (2007)/1-01 15 Step.m4a
+13:Radiohead/In Rainbows (2007)/1-02 Bodysnatchers.m4a
+14:Radiohead/In Rainbows (2007)/1-03 Nude.m4a
+15:Radiohead/In Rainbows (2007)/1-04 Weird Fishes_Arpeggi.m4a
+16:Radiohead/In Rainbows (2007)/1-05 All I Need.m4a
+17:Radiohead/In Rainbows (2007)/1-06 Faust Arp.m4a
+18:Radiohead/In Rainbows (2007)/1-07 Reckoner.m4a
+19:Radiohead/In Rainbows (2007)/1-08 House Of Cards.m4a
+20:Radiohead/In Rainbows (2007)/1-09 Jigsaw Falling Into Place.m4a
+21:Radiohead/In Rainbows (2007)/1-10 Videotape.m4a
+22:Radiohead/In Rainbows (2007)/1-01 15 Step.m4a
+23:Radiohead/In Rainbows (2007)/1-02 Bodysnatchers.m4a
+24:Radiohead/In Rainbows (2007)/1-03 Nude.m4a
+25:Radiohead/In Rainbows (2007)/1-04 Weird Fishes_Arpeggi.m4a
+26:Radiohead/In Rainbows (2007)/1-05 All I Need.m4a
+27:Radiohead/In Rainbows (2007)/1-06 Faust Arp.m4a
+28:Radiohead/In Rainbows (2007)/1-07 Reckoner.m4a
+29:Radiohead/In Rainbows (2007)/1-08 House Of Cards.m4a
+30:Radiohead/In Rainbows (2007)/1-09 Jigsaw Falling Into Place.m4a
+31:Radiohead/In Rainbows (2007)/1-10 Videotape.m4a
 playlist_end
