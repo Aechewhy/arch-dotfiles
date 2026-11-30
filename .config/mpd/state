@@ -1,8 +1,8 @@
 sw_volume: 100
 audio_device_state:1:PipeWire
-state: pause
-current: 16
-time: 130.232
+state: play
+current: 1
+time: 119.85300000000001
 random: 0
 repeat: 0
 single: 0
@@ -12,36 +12,15 @@ mixrampdb: 0
 mixrampdelay: -1
 lastloadedplaylist: 
 playlist_begin
-0:Radiohead/OK Computer (1997)/01 Airbag.flac
-1:Radiohead/OK Computer (1997)/02 Paranoid Android.flac
-2:Radiohead/OK Computer (1997)/03 Subterranean Homesick Alien.flac
-3:Radiohead/OK Computer (1997)/04 Exit Music (for a Film).flac
-4:Radiohead/OK Computer (1997)/05 Let Down.flac
-5:Radiohead/OK Computer (1997)/06 Karma Police.flac
-6:Radiohead/OK Computer (1997)/07 Fitter Happier.flac
-7:Radiohead/OK Computer (1997)/08 Electioneering.flac
-8:Radiohead/OK Computer (1997)/09 Climbing Up the Walls.flac
-9:Radiohead/OK Computer (1997)/10 No Surprises.flac
-10:Radiohead/OK Computer (1997)/11 Lucky.flac
-11:Radiohead/OK Computer (1997)/12 The Tourist.flac
-12:Radiohead/In Rainbows (2007)/1-01 15 Step.m4a
-13:Radiohead/In Rainbows (2007)/1-02 Bodysnatchers.m4a
-14:Radiohead/In Rainbows (2007)/1-03 Nude.m4a
-15:Radiohead/In Rainbows (2007)/1-04 Weird Fishes_Arpeggi.m4a
-16:Radiohead/In Rainbows (2007)/1-05 All I Need.m4a
-17:Radiohead/In Rainbows (2007)/1-06 Faust Arp.m4a
-18:Radiohead/In Rainbows (2007)/1-07 Reckoner.m4a
-19:Radiohead/In Rainbows (2007)/1-08 House Of Cards.m4a
-20:Radiohead/In Rainbows (2007)/1-09 Jigsaw Falling Into Place.m4a
-21:Radiohead/In Rainbows (2007)/1-10 Videotape.m4a
-22:Radiohead/In Rainbows (2007)/1-01 15 Step.m4a
-23:Radiohead/In Rainbows (2007)/1-02 Bodysnatchers.m4a
-24:Radiohead/In Rainbows (2007)/1-03 Nude.m4a
-25:Radiohead/In Rainbows (2007)/1-04 Weird Fishes_Arpeggi.m4a
-26:Radiohead/In Rainbows (2007)/1-05 All I Need.m4a
-27:Radiohead/In Rainbows (2007)/1-06 Faust Arp.m4a
-28:Radiohead/In Rainbows (2007)/1-07 Reckoner.m4a
-29:Radiohead/In Rainbows (2007)/1-08 House Of Cards.m4a
-30:Radiohead/In Rainbows (2007)/1-09 Jigsaw Falling Into Place.m4a
-31:Radiohead/In Rainbows (2007)/1-10 Videotape.m4a
+0:Radiohead/Ok Computer OKNOTOK 1997 2017/01 - I Promise.flac
+1:Radiohead/Ok Computer OKNOTOK 1997 2017/02 - Man of War.flac
+2:Radiohead/Ok Computer OKNOTOK 1997 2017/03 - Lift.flac
+3:Radiohead/Ok Computer OKNOTOK 1997 2017/04 - Lull (Remastered).flac
+4:Radiohead/Ok Computer OKNOTOK 1997 2017/05 - Meeting in the Aisle (Remastered).flac
+5:Radiohead/Ok Computer OKNOTOK 1997 2017/06 - Melatonin (Remastered).flac
+6:Radiohead/Ok Computer OKNOTOK 1997 2017/07 - A Reminder (Remastered).flac
+7:Radiohead/Ok Computer OKNOTOK 1997 2017/08 - Polyethylene (Parts 1 & 2) (Remastered).flac
+8:Radiohead/Ok Computer OKNOTOK 1997 2017/09 - Pearly (Remastered).flac
+9:Radiohead/Ok Computer OKNOTOK 1997 2017/10 - Palo Alto (Remastered).flac
+10:Radiohead/Ok Computer OKNOTOK 1997 2017/11 - How I Made My Millions (Remastered).flac
 playlist_end

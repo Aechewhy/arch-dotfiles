@@ -207,6 +207,7 @@ better_blur_dxEnabled=true
 blurEnabled=false
 dimscreenEnabled=false
 forceblurEnabled=true
+leapkEnabled=true
 minimizeallEnabled=true
 screenedgeEnabled=false
 shakecursorEnabled=false
