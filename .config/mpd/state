@@ -1,8 +1,6 @@
 sw_volume: 100
 audio_device_state:1:PipeWire
-state: pause
-current: 6
-time: 0.752
+state: stop
 random: 0
 repeat: 0
 single: 0
@@ -12,15 +10,4 @@ mixrampdb: 0
 mixrampdelay: -1
 lastloadedplaylist: 
 playlist_begin
-0:Radiohead/Ok Computer OKNOTOK 1997 2017/01 - I Promise.flac
-1:Radiohead/Ok Computer OKNOTOK 1997 2017/02 - Man of War.flac
-2:Radiohead/Ok Computer OKNOTOK 1997 2017/03 - Lift.flac
-3:Radiohead/Ok Computer OKNOTOK 1997 2017/04 - Lull (Remastered).flac
-4:Radiohead/Ok Computer OKNOTOK 1997 2017/05 - Meeting in the Aisle (Remastered).flac
-5:Radiohead/Ok Computer OKNOTOK 1997 2017/06 - Melatonin (Remastered).flac
-6:Radiohead/Ok Computer OKNOTOK 1997 2017/07 - A Reminder (Remastered).flac
-7:Radiohead/Ok Computer OKNOTOK 1997 2017/08 - Polyethylene (Parts 1 & 2) (Remastered).flac
-8:Radiohead/Ok Computer OKNOTOK 1997 2017/09 - Pearly (Remastered).flac
-9:Radiohead/Ok Computer OKNOTOK 1997 2017/10 - Palo Alto (Remastered).flac
-10:Radiohead/Ok Computer OKNOTOK 1997 2017/11 - How I Made My Millions (Remastered).flac
 playlist_end
