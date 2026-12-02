@@ -1,13 +1,65 @@
 sw_volume: 100
 audio_device_state:1:PipeWire
-state: stop
+state: pause
+current: 2
+time: 3.255
 random: 0
 repeat: 0
-single: 0
+single: oneshot
 consume: 0
 crossfade: 0
 mixrampdb: 0
 mixrampdelay: -1
 lastloadedplaylist: 
 playlist_begin
+0:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/07 Disturbance.flac
+1:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/13 Richard.flac
+2:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/18 Around.flac
+3:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/24 Java.flac
+4:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/25 Rust.flac
+5:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/22 Frantic Aerobics.flac
+6:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/49 Escape From Midwitch Valley.flac
+7:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/08 Technoir (feat. Noir Deco).flac
+8:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/38 The Rumble.flac
+9:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/17 New Wave Hookers.flac
+10:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/31 Run.flac
+11:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/15 Decade Dance.flac
+12:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/37 NARC.flac
+13:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/35 The Way Home.flac
+14:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/45 Fahkeet.flac
+15:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/06 Dust.flac
+16:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/26 Delay.flac
+17:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/27 We're Sorry.flac
+18:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/02 Detection.flac
+19:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/34 Quixotic.flac
+20:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/28 Bloodline.flac
+21:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/46 Abyss.flac
+22:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/32 Ghost.flac
+23:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/10 Simma Hem.flac
+24:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/42 Acid Spit.flac
+25:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/01 Untitled.flac
+26:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/47 Abyss Intro.flac
+27:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/19 In The Face Of Evil.flac
+28:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/41 She Swallowed Burning Coals.flac
+29:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/36 Richard.flac
+30:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/04 Voyager.flac
+31:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/40 Miss Minnie.flac
+32:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/09 Guided Meditation.flac
+33:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/30 Keep Calm.flac
+34:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/07 Disturbance.flac
+35:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/29 Roller Mobster.flac
+36:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/39 Le Perv.flac
+37:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/12 Hollywood Heights.flac
+38:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/43 Slum Lord.flac
+39:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/03 Blizzard.flac
+40:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/20 Untitled.flac
+41:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/16 Interlude.flac
+42:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/21 Remorse.flac
+43:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/11 Divide.flac
+44:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/14 Chamber of Reflections.flac
+45:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/44 Future Club.flac
+46:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/23 Sexualizer.flac
+47:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/05 She Meditates.flac
+48:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/48 Black Tar.flac
+49:Hotline Miami/Hotline Miami 2 Wrong Number - Soundtrack/33 Hotline Theme.flac
 playlist_end
