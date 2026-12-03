@@ -298,7 +298,7 @@ immutability=1
 lastScreen=0
 location=0
 plugin=org.kde.desktopcontainment
-wallpaperplugin=org.kde.slideshow
+wallpaperplugin=org.kde.image
 
 [Containments][203][ConfigDialog]
 DialogHeight=630
@@ -314,11 +314,11 @@ sortMode=-1
 Color=187,54,218,186
 
 [Containments][203][Wallpaper][org.kde.image][General]
-Image=file:///home/aechewhy/Pictures/Wallpapers/Album covers/Radiohead/OK Computer (uncropped no title).png
+Image=file:///home/aechewhy/Pictures/Wallpapers/Album covers/In the court of the crimson king (uncropped).jpg
 SlidePaths=/home/aechewhy/.local/share/wallpapers/,/usr/share/wallpapers/
 
 [Containments][203][Wallpaper][org.kde.slideshow][General]
-Image=file:///home/aechewhy/Pictures/Wallpapers/Catppuccin/sunset.jpg
+Image=file:///home/aechewhy/Pictures/Wallpapers/Catppuccin/subway.jpg
 SlideInterval=300
 SlidePaths=/home/aechewhy/Pictures/Wallpapers/Catppuccin/,/home/aechewhy/Pictures/Wallpapers/Tokyonight/
 UncheckedSlides=/home/aechewhy/Pictures/Wallpapers/Tokyonight/pacman.png,/home/aechewhy/Pictures/Wallpapers/Tokyonight/neovim.png,/home/aechewhy/Pictures/Wallpapers/Tokyonight/void_original.png,/home/aechewhy/Pictures/Wallpapers/Tokyonight/Binary.png
@@ -335,21 +335,23 @@ immutability=1
 lastScreen=1
 location=0
 plugin=org.kde.desktopcontainment
-wallpaperplugin=org.kde.slideshow
+wallpaperplugin=org.kde.image
 
 [Containments][204][ConfigDialog]
 DialogHeight=630
 DialogWidth=809
 
 [Containments][204][Wallpaper][org.kde.image][General]
-Image=file:///home/aechewhy/Pictures/Wallpapers/Tokyonight/tokyonight_original.png
+Color=0,0,0
+FillMode=1
+Image=file:///home/aechewhy/Pictures/Wallpapers/Album covers/Radiohead/The Bends.jpg
 SlidePaths=/home/aechewhy/.local/share/wallpapers/,/usr/share/wallpapers/
 
 [Containments][204][Wallpaper][org.kde.slideshow][General]
-Image=file:///home/aechewhy/Pictures/Wallpapers/Catppuccin/dominik-mayer-24.jpg
+Image=file:///home/aechewhy/Pictures/Wallpapers/Album covers/Everywhere at the End of Time/Everywhere at the End of Time (Stage 6).jpg
 SlideInterval=300
-SlidePaths=/home/aechewhy/Pictures/Wallpapers/Catppuccin/,/home/aechewhy/Pictures/Wallpapers/Tokyonight/
-UncheckedSlides=/home/aechewhy/Pictures/Wallpapers/Tokyonight/pacman.png,/home/aechewhy/Pictures/Wallpapers/Tokyonight/neovim.png,/home/aechewhy/Pictures/Wallpapers/Tokyonight/void_original.png,/home/aechewhy/Pictures/Wallpapers/Tokyonight/Binary.png
+SlidePaths=/home/aechewhy/Pictures/Wallpapers/Album covers/
+UncheckedSlides=/home/aechewhy/Pictures/Wallpapers/Tokyonight/pacman.png,/home/aechewhy/Pictures/Wallpapers/Tokyonight/neovim.png,/home/aechewhy/Pictures/Wallpapers/Tokyonight/void_original.png,/home/aechewhy/Pictures/Wallpapers/Tokyonight/Binary.png,/home/aechewhy/Pictures/Wallpapers/Album covers/Pink Floyd/The Dark side of the moon/Catppuccin-TDSOTM.png,/home/aechewhy/Pictures/Wallpapers/Album covers/Pink Floyd/The Dark side of the moon/dark_side_of_the_moon_4k_heartbeat.png,/home/aechewhy/Pictures/Wallpapers/Album covers/Pink Floyd/The Dark side of the moon/Gruvbox TDSOTM.png,/home/aechewhy/Pictures/Wallpapers/Album covers/Pink Floyd/The Dark side of the moon/hi-res-album-cover-art-for-pink.png,/home/aechewhy/Pictures/Wallpapers/Album covers/Pink Floyd/The Dark side of the moon/LockscreenPrism.png,/home/aechewhy/Pictures/Wallpapers/Album covers/Pink Floyd/The Dark side of the moon/PinkDouble.png,/home/aechewhy/Pictures/Wallpapers/Album covers/Pink Floyd/The Dark side of the moon/PinkSingle.png,/home/aechewhy/Pictures/Wallpapers/Album covers/Pink Floyd/The Dark side of the moon/PinkTriple.png,/home/aechewhy/Pictures/Wallpapers/Album covers/Pink Floyd/The Dark side of the moon/Pulse.jpg,/home/aechewhy/Pictures/Wallpapers/Album covers/Pink Floyd/The Dark side of the moon/TDSOTM-Full-Cover.jpg,/home/aechewhy/Pictures/Wallpapers/Album covers/Pink Floyd/The Dark side of the moon/TDSOTM_phone.png,/home/aechewhy/Pictures/Wallpapers/Album covers/Pink Floyd/The Dark side of the moon/The Darch Side of the Moon.png,/home/aechewhy/Pictures/Wallpapers/Album covers/Pink Floyd/The Dark side of the moon/The dark side of the moon.png,/home/aechewhy/Pictures/Wallpapers/Album covers/Pink Floyd/The Dark side of the moon/wp.png,/home/aechewhy/Pictures/Wallpapers/Album covers/Radiohead/Kid A (no title).jpg,/home/aechewhy/Pictures/Wallpapers/Album covers/Radiohead/Kid A (uncropped no title).png,/home/aechewhy/Pictures/Wallpapers/Album covers/Radiohead/Kid A (uncropped).png,/home/aechewhy/Pictures/Wallpapers/Album covers/Radiohead/Kid A.jpg,/home/aechewhy/Pictures/Wallpapers/Album covers/Radiohead/OK Computer.jpg,/home/aechewhy/Pictures/Wallpapers/Album covers/Radiohead/A Moon Shaped Pool.jpg,/home/aechewhy/Pictures/Wallpapers/Album covers/Pink Floyd/Wish you were here.jpg,/home/aechewhy/Pictures/Wallpapers/Album covers/Pink Floyd/Meddle.jpg,/home/aechewhy/Pictures/Wallpapers/Album covers/Phone/Meddle_phone.png,/home/aechewhy/Pictures/Wallpapers/Album covers/Phone/Wish you were here.png,/home/aechewhy/Pictures/Wallpapers/Album covers/Pink Floyd/Double wish you were here.png
 
 [ScreenMapping]
 itemsOnDisabledScreens=0,8701c2f2-a516-450f-a727-abdec5df0c7c,1,desktop:/Dead Cells.desktop
