@@ -1,8 +1,8 @@
 sw_volume: 100
 audio_device_state:1:PipeWire
-state: pause
-current: 4
-time: 438.64
+state: play
+current: 5
+time: 116.393
 random: 0
 repeat: 0
 single: 0
@@ -17,4 +17,14 @@ playlist_begin
 2:King Crimson/In the Court of the Crimson King (1969)/03 - King Crimson - Epitaph.m4a
 3:King Crimson/In the Court of the Crimson King (1969)/04 - King Crimson - Moonchild.m4a
 4:King Crimson/In the Court of the Crimson King (1969)/05 - King Crimson - The Court of the Crimson King.m4a
+5:Radiohead/In Rainbows (2007)/1-01 15 Step.m4a
+6:Radiohead/In Rainbows (2007)/1-02 Bodysnatchers.m4a
+7:Radiohead/In Rainbows (2007)/1-03 Nude.m4a
+8:Radiohead/In Rainbows (2007)/1-04 Weird Fishes_Arpeggi.m4a
+9:Radiohead/In Rainbows (2007)/1-05 All I Need.m4a
+10:Radiohead/In Rainbows (2007)/1-06 Faust Arp.m4a
+11:Radiohead/In Rainbows (2007)/1-07 Reckoner.m4a
+12:Radiohead/In Rainbows (2007)/1-08 House Of Cards.m4a
+13:Radiohead/In Rainbows (2007)/1-09 Jigsaw Falling Into Place.m4a
+14:Radiohead/In Rainbows (2007)/1-10 Videotape.m4a
 playlist_end
