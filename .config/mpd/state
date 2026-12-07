@@ -1,8 +1,8 @@
 sw_volume: 100
 audio_device_state:1:PipeWire
-state: play
-current: 13
-time: 119.808
+state: pause
+current: 17
+time: 78.974
 random: 0
 repeat: 0
 single: 0
@@ -27,4 +27,18 @@ playlist_begin
 12:Radiohead/In Rainbows (2007)/1-08 House Of Cards.m4a
 13:Radiohead/In Rainbows (2007)/1-09 Jigsaw Falling Into Place.m4a
 14:Radiohead/In Rainbows (2007)/1-10 Videotape.m4a
+15:Tiểu đường/3 (tuyển tập nhạc Ngọt mới trẻ sôi động 2019) (2019)/01-01 MÀU (đen trắng).flac
+16:Tiểu đường/3 (tuyển tập nhạc Ngọt mới trẻ sôi động 2019) (2019)/01-02 MẾU MÁO (T.T).flac
+17:Tiểu đường/3 (tuyển tập nhạc Ngọt mới trẻ sôi động 2019) (2019)/01-03 EM CÓ CHẮC KHÔNG (_) (bài ca rebound).flac
+18:Tiểu đường/3 (tuyển tập nhạc Ngọt mới trẻ sôi động 2019) (2019)/01-04 GIẢ VỜ.flac
+19:Tiểu đường/3 (tuyển tập nhạc Ngọt mới trẻ sôi động 2019) (2019)/01-05 CHUÔNG BÁO THỨC (sáng rồi).flac
+20:Tiểu đường/3 (tuyển tập nhạc Ngọt mới trẻ sôi động 2019) (2019)/01-06 (sau đây là) DỰ BÁO THỜI TIẾT (cho các vùng vào ngày mai).flac
+21:Tiểu đường/3 (tuyển tập nhạc Ngọt mới trẻ sôi động 2019) (2019)/01-07 CHUYỂN KÊNH (sản phẩm này không phải là thuốc).flac
+22:Tiểu đường/3 (tuyển tập nhạc Ngọt mới trẻ sôi động 2019) (2019)/01-08 HẾT THỜI.flac
+23:Tiểu đường/3 (tuyển tập nhạc Ngọt mới trẻ sôi động 2019) (2019)/01-09 VÉ ĐI THIÊN ĐƯỜNG (một chiều).flac
+24:Tiểu đường/3 (tuyển tập nhạc Ngọt mới trẻ sôi động 2019) (2019)/01-10 (tôi) ĐI TRÚ ĐÔNG.flac
+25:Tiểu đường/3 (tuyển tập nhạc Ngọt mới trẻ sôi động 2019) (2019)/01-11 (bé).flac
+26:Tiểu đường/3 (tuyển tập nhạc Ngọt mới trẻ sôi động 2019) (2019)/01-12 LẦN CUỐI (đi bên em xót xa người ơi).flac
+27:Tiểu đường/3 (tuyển tập nhạc Ngọt mới trẻ sôi động 2019) (2019)/01-13 NỨT (đôi chân đôi tay đôi mắt trái tim).flac
+28:Tiểu đường/3 (tuyển tập nhạc Ngọt mới trẻ sôi động 2019) (2019)/01-14 RU MÌNH.flac
 playlist_end
