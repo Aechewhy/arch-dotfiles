@@ -2,7 +2,7 @@ sw_volume: 100
 audio_device_state:1:PipeWire
 state: pause
 current: 20
-time: 123.23400000000001
+time: 126.012
 random: 0
 repeat: 0
 single: 0
