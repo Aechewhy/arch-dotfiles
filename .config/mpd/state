@@ -1,7 +1,6 @@
 sw_volume: 100
 audio_device_state:1:PipeWire
 state: stop
-current: 0
 random: 0
 repeat: 0
 single: 0
@@ -11,33 +10,4 @@ mixrampdb: 0
 mixrampdelay: -1
 lastloadedplaylist: 
 playlist_begin
-0:King Crimson/In the Court of the Crimson King (1969)/01 - King Crimson - 21st Century Schizoid Man.m4a
-1:King Crimson/In the Court of the Crimson King (1969)/02 - King Crimson - I Talk to the Wind.m4a
-2:King Crimson/In the Court of the Crimson King (1969)/03 - King Crimson - Epitaph.m4a
-3:King Crimson/In the Court of the Crimson King (1969)/04 - King Crimson - Moonchild.m4a
-4:King Crimson/In the Court of the Crimson King (1969)/05 - King Crimson - The Court of the Crimson King.m4a
-5:Radiohead/In Rainbows (2007)/1-01 15 Step.m4a
-6:Radiohead/In Rainbows (2007)/1-02 Bodysnatchers.m4a
-7:Radiohead/In Rainbows (2007)/1-03 Nude.m4a
-8:Radiohead/In Rainbows (2007)/1-04 Weird Fishes_Arpeggi.m4a
-9:Radiohead/In Rainbows (2007)/1-05 All I Need.m4a
-10:Radiohead/In Rainbows (2007)/1-06 Faust Arp.m4a
-11:Radiohead/In Rainbows (2007)/1-07 Reckoner.m4a
-12:Radiohead/In Rainbows (2007)/1-08 House Of Cards.m4a
-13:Radiohead/In Rainbows (2007)/1-09 Jigsaw Falling Into Place.m4a
-14:Radiohead/In Rainbows (2007)/1-10 Videotape.m4a
-15:Tiểu đường/3 (tuyển tập nhạc Ngọt mới trẻ sôi động 2019) (2019)/01-01 MÀU (đen trắng).flac
-16:Tiểu đường/3 (tuyển tập nhạc Ngọt mới trẻ sôi động 2019) (2019)/01-02 MẾU MÁO (T.T).flac
-17:Tiểu đường/3 (tuyển tập nhạc Ngọt mới trẻ sôi động 2019) (2019)/01-03 EM CÓ CHẮC KHÔNG (_) (bài ca rebound).flac
-18:Tiểu đường/3 (tuyển tập nhạc Ngọt mới trẻ sôi động 2019) (2019)/01-04 GIẢ VỜ.flac
-19:Tiểu đường/3 (tuyển tập nhạc Ngọt mới trẻ sôi động 2019) (2019)/01-05 CHUÔNG BÁO THỨC (sáng rồi).flac
-20:Tiểu đường/3 (tuyển tập nhạc Ngọt mới trẻ sôi động 2019) (2019)/01-06 (sau đây là) DỰ BÁO THỜI TIẾT (cho các vùng vào ngày mai).flac
-21:Tiểu đường/3 (tuyển tập nhạc Ngọt mới trẻ sôi động 2019) (2019)/01-07 CHUYỂN KÊNH (sản phẩm này không phải là thuốc).flac
-22:Tiểu đường/3 (tuyển tập nhạc Ngọt mới trẻ sôi động 2019) (2019)/01-08 HẾT THỜI.flac
-23:Tiểu đường/3 (tuyển tập nhạc Ngọt mới trẻ sôi động 2019) (2019)/01-09 VÉ ĐI THIÊN ĐƯỜNG (một chiều).flac
-24:Tiểu đường/3 (tuyển tập nhạc Ngọt mới trẻ sôi động 2019) (2019)/01-10 (tôi) ĐI TRÚ ĐÔNG.flac
-25:Tiểu đường/3 (tuyển tập nhạc Ngọt mới trẻ sôi động 2019) (2019)/01-11 (bé).flac
-26:Tiểu đường/3 (tuyển tập nhạc Ngọt mới trẻ sôi động 2019) (2019)/01-12 LẦN CUỐI (đi bên em xót xa người ơi).flac
-27:Tiểu đường/3 (tuyển tập nhạc Ngọt mới trẻ sôi động 2019) (2019)/01-13 NỨT (đôi chân đôi tay đôi mắt trái tim).flac
-28:Tiểu đường/3 (tuyển tập nhạc Ngọt mới trẻ sôi động 2019) (2019)/01-14 RU MÌNH.flac
 playlist_end
