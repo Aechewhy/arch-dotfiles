@@ -4,14 +4,16 @@
 
 -f bestaudio
 -x
---audio-format aac
 --audio-quality 0
-
+# Square album artwork
+--convert-thumbnails png
+--ppa "ThumbnailsConvertor+ffmpeg_o:-vf crop=ih:ih"
 --embed-thumbnail
+# Metadata
 --embed-metadata
 --parse-metadata "playlist_index:%(track_number)s"
 
--o "/home/aechewhy/Downloads/%(title)s.%(ext)s"
+-o "/home/aechewhy/Music/Tạp âm/%(title)s.%(ext)s"
 
 
 ################
