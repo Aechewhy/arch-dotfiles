@@ -13,7 +13,7 @@
 --embed-metadata
 --parse-metadata "playlist_index:%(track_number)s"
 
--o "/home/aechewhy/Music/Tạp âm/%(title)s.%(ext)s"
+-o "/home/aechewhy/Music/Tạp âm/%(autonumber)02d %(title)s.%(ext)s"
 
 
 ################
