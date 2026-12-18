@@ -1,8 +1,8 @@
 sw_volume: 70
 audio_device_state:1:PipeWire
 state: play
-current: 5
-time: 80.874
+current: 7
+time: 120.06700000000001
 random: 0
 repeat: 0
 single: 0
