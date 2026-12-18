@@ -251,7 +251,7 @@ plugin=org.kde.plasma.kicker
 
 [Containments][161][Applets][202][Configuration]
 popupHeight=524
-popupWidth=366
+popupWidth=312
 
 [Containments][161][Applets][202][Configuration][General]
 favoritesPortedToKAstats=true
@@ -330,6 +330,7 @@ Image=file:///home/aechewhy/Pictures/Wallpapers/Topo/5376704_2804172.jpg
 
 [Containments][204]
 ItemGeometries-1670x939=
+ItemGeometries-1920x1080=
 ItemGeometriesHorizontal=
 activityId=8701c2f2-a516-450f-a727-abdec5df0c7c
 formfactor=0
