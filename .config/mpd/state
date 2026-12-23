@@ -1,8 +1,8 @@
 sw_volume: 100
 audio_device_state:1:PipeWire
-state: pause
-current: 9
-time: 80.159
+state: play
+current: 1
+time: 95.72500000000001
 random: 0
 repeat: 0
 single: 0
@@ -12,16 +12,15 @@ mixrampdb: 0
 mixrampdelay: -1
 lastloadedplaylist: 
 playlist_begin
-0:Radiohead/Kid A Mnesia/01 Like Spinning Plates.m4a
-1:Radiohead/Kid A Mnesia/02 Untitled v1.m4a
-2:Radiohead/Kid A Mnesia/03 Fog.m4a
-3:Radiohead/Kid A Mnesia/04 If You Say the Word.m4a
-4:Radiohead/Kid A Mnesia/05 Follow Me Around.m4a
-5:Radiohead/Kid A Mnesia/06 Pulk_Pull.m4a
-6:Radiohead/Kid A Mnesia/07 Untitled v2.m4a
-7:Radiohead/Kid A Mnesia/08 The Morning Bell.m4a
-8:Radiohead/Kid A Mnesia/09 Pyramid Strings.m4a
-9:Radiohead/Kid A Mnesia/10 Alt. Fast Track.m4a
-10:Radiohead/Kid A Mnesia/11 Untitled v3.m4a
-11:Radiohead/Kid A Mnesia/12 How to Disappear into Strings.m4a
+0:Radiohead/Amesiac/01 Packt Like Sardines In a Crushd Tin Box.m4a
+1:Radiohead/Amesiac/02 Pyramid Song.m4a
+2:Radiohead/Amesiac/03 Pulk_Pull Revolving Doors.m4a
+3:Radiohead/Amesiac/04 You And Whose Army.m4a
+4:Radiohead/Amesiac/05 I Might Be Wrong.m4a
+5:Radiohead/Amesiac/06 Knives Out.m4a
+6:Radiohead/Amesiac/07 Morning Bell_Amnesiac.m4a
+7:Radiohead/Amesiac/08 Dollars and Cents.m4a
+8:Radiohead/Amesiac/09 Hunting Bears.m4a
+9:Radiohead/Amesiac/10 Like Spinning Plates.m4a
+10:Radiohead/Amesiac/11 Life In a Glasshouse.m4a
 playlist_end
