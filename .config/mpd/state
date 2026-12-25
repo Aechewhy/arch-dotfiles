@@ -1,8 +1,8 @@
 sw_volume: 100
 audio_device_state:1:PipeWire
-state: pause
-current: 2
-time: 23.274
+state: play
+current: 9
+time: 119.956
 random: 0
 repeat: 0
 single: 0
@@ -12,15 +12,22 @@ mixrampdb: 0
 mixrampdelay: -1
 lastloadedplaylist: 
 playlist_begin
-0:Radiohead/Amesiac/01 Packt Like Sardines In a Crushd Tin Box.m4a
-1:Radiohead/Amesiac/02 Pyramid Song.m4a
-2:Radiohead/Amesiac/03 Pulk_Pull Revolving Doors.m4a
-3:Radiohead/Amesiac/04 You And Whose Army.m4a
-4:Radiohead/Amesiac/05 I Might Be Wrong.m4a
-5:Radiohead/Amesiac/06 Knives Out.m4a
-6:Radiohead/Amesiac/07 Morning Bell_Amnesiac.m4a
-7:Radiohead/Amesiac/08 Dollars and Cents.m4a
-8:Radiohead/Amesiac/09 Hunting Bears.m4a
-9:Radiohead/Amesiac/10 Like Spinning Plates.m4a
-10:Radiohead/Amesiac/11 Life In a Glasshouse.m4a
+0:Radiohead/In Rainbows (2007)/1-01 15 Step.m4a
+1:Radiohead/In Rainbows (2007)/1-02 Bodysnatchers.m4a
+2:Radiohead/In Rainbows (2007)/1-03 Nude.m4a
+3:Radiohead/In Rainbows (2007)/1-04 Weird Fishes_Arpeggi.m4a
+4:Radiohead/In Rainbows (2007)/1-05 All I Need.m4a
+5:Radiohead/In Rainbows (2007)/1-06 Faust Arp.m4a
+6:Radiohead/In Rainbows (2007)/1-07 Reckoner.m4a
+7:Radiohead/In Rainbows (2007)/1-08 House Of Cards.m4a
+8:Radiohead/In Rainbows (2007)/1-09 Jigsaw Falling Into Place.m4a
+9:Radiohead/In Rainbows (2007)/1-10 Videotape.m4a
+10:Radiohead/In Rainbows (Disk 2)/2-01 MK 1.m4a
+11:Radiohead/In Rainbows (Disk 2)/2-02 Down Is The New Up.m4a
+12:Radiohead/In Rainbows (Disk 2)/2-03 Go Slowly.m4a
+13:Radiohead/In Rainbows (Disk 2)/2-04 MK 2.m4a
+14:Radiohead/In Rainbows (Disk 2)/2-05 Last Flowers To The Hospital.m4a
+15:Radiohead/In Rainbows (Disk 2)/2-06 Up On The Ladder.m4a
+16:Radiohead/In Rainbows (Disk 2)/2-07 Bangers & Mash.m4a
+17:Radiohead/In Rainbows (Disk 2)/2-08 4 Minute Warning.m4a
 playlist_end
