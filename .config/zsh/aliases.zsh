@@ -28,4 +28,6 @@ alias n="nvim"
 #conservation_mode
 alias bat100="echo 0 | sudo tee /sys/bus/platform/drivers/ideapad_acpi/VPC2004:00/conservation_mode"
 alias bat80="echo 1 | sudo tee /sys/bus/platform/drivers/ideapad_acpi/VPC2004:00/conservation_mode"
-alias yt=yt-dlp
+#yt-dlp
+alias yt='yt-dlp'
+alias ytv='yt-dlp --config-locations ~/.config/yt-dlp/video.conf'
