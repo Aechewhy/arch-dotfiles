@@ -4,10 +4,10 @@ while true; do
   sleep 1800
 
   notify-send \
-    --app-name="Water Reminder" \
+    --wait \
     --urgency=critical \
     --expire-time=0 \
-    --icon=dialog-information \
+    --app-name="Water Reminder" \
     "Your dehydrated body" \
-    "💧 Drink some water!"
+    "💧 Drink some water!" &
 done

@@ -35,5 +35,8 @@ Seen=true
 [Applications][zen]
 Seen=true
 
+[DoNotDisturb]
+WhenFullscreen=false
+
 [Notifications]
 PopupPosition=BottomRight
