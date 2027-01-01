@@ -1,13 +1,5 @@
 {
   "markdown:toggle-preview": [],
-  "command-palette:open": [
-    {
-      "modifiers": [
-        "Mod"
-      ],
-      "key": " "
-    }
-  ],
   "app:toggle-left-sidebar": [
     {
       "modifiers": [
@@ -154,6 +146,14 @@
         "Mod"
       ],
       "key": "\\"
+    }
+  ],
+  "command-palette:open": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": " "
     }
   ]
 }
