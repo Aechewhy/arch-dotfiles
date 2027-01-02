@@ -1,0 +1,39 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+BLUR_PKG="kwin-effects-better-blur-dx"
+LEAPK_INSTALLER="${LEAPK_INSTALLER:-}" # Optional: path to your LeapK installer/script
+
+log() { printf '\n==> %s\n' "$*"; }
+
+require_cmd() {
+  command -v "$1" >/dev/null 2>&1 || {
+    echo "Missing required command: $1" >&2
+    exit 1
+  }
+}
+
+require_cmd yay
+require_cmd pacman
+
+# 1. Rebuild Better Blur DX against the newly upgraded KWin headers/ABI
+if pacman -Qi "$BLUR_PKG" >/dev/null 2>&1; then
+  log "Rebuilding ${BLUR_PKG}..."
+  yay -S --rebuild --answerclean All --answerdiff None "$BLUR_PKG"
+else
+  log "${BLUR_PKG} is not currently installed; skipping rebuild."
+fi
+
+# 2. Restore/reinstall LeapK (AUR/repo package if present, otherwise custom hook)
+if pacman -Qi "leapk" >/dev/null 2>&1 || yay -Si "leapk" >/dev/null 2>&1; then
+  log "Reinstalling leapk via yay..."
+  yay -S --rebuild --answerclean All --answerdiff None leapk
+elif [[ -n "$LEAPK_INSTALLER" && -x "$LEAPK_INSTALLER" ]]; then
+  log "Running LeapK installer: $LEAPK_INSTALLER"
+  "$LEAPK_INSTALLER"
+else
+  log "LeapK package not found in pacman/AUR and LEAPK_INSTALLER is unset."
+  echo "Set LEAPK_INSTALLER=/path/to/installer or add your LeapK restore command here."
+fi
+
+log "Done. Log out and back in (or restart your Plasma session) so KWin loads the rebuilt blur effect."
